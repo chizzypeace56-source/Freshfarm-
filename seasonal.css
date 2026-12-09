@@ -1,0 +1,441 @@
+
+/* =========================================
+   FRESHFARM - SEASONAL PAGE STYLING
+========================================= */
+
+
+/* =========================================
+   1. GENERAL STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    background-color: oldlace;
+    color: black;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 85px;
+}
+
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.seasonal-header {
+    width: 100%;
+    min-height: 95px;
+    padding: 20px 25px;
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.seasonal-logo {
+    color: darkgreen;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo {
+    width: 230px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+}
+
+.logo img {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+
+.seasonal-cart {
+    color: seagreen;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   3. MAIN CONTENT
+========================================= */
+
+.seasonal-main {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+
+    padding: 60px 27px 80px;
+}
+
+
+/* =========================================
+   4. SEASON CONTAINERS
+========================================= */
+
+.season-section {
+    width: 100%;
+    margin-bottom: 40px;
+
+    background-color: white;
+
+    border: 1px solid darkgray;
+    border-radius: 14px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   5. SEASON HEADINGS
+========================================= */
+
+.season-heading {
+    width: 100%;
+    min-height: 73px;
+
+    padding: 17px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: white;
+}
+
+.season-heading h2 {
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.season-heading span {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* RAINY SEASON */
+
+.rainy-heading {
+    background-color: #205b40;
+}
+
+
+/* DRY SEASON */
+
+.dry-heading {
+    background-color: chocolate;
+}
+
+
+/* =========================================
+   6. CROP ROWS
+========================================= */
+
+.season-crop-row {
+    width: 100%;
+    min-height: 75px;
+
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: white;
+
+    border-top: 1px solid darkgray;
+    gap: 8px;
+}
+
+.season-crop-row h3 {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   7. AVAILABILITY LABELS
+========================================= */
+
+.crop-labels {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 9px;
+    flex-wrap: nowrap;
+}
+
+
+/* YELLOW LABEL */
+
+.availability-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 95px;
+    min-height: 40px;
+
+    padding: 10px 14px;
+
+    background-color: #f4c54e;
+    color: black;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+/* LIGHT GREEN LABEL */
+
+.both-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 98px;
+    min-height: 40px;
+
+    padding: 10px 14px;
+
+    background-color: #dce9d8;
+    color: black;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   8. BOTTOM NAVIGATION
+========================================= */
+
+.seasonal-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 70px;
+
+    padding: 10px 12px;
+
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    border-top: 1px solid lightgray;
+
+    z-index: 1000;
+}
+
+.seasonal-bottom-nav a {
+    color: black;
+    font-size: 14px;
+
+    text-decoration: none;
+
+    padding: 8px 5px;
+}
+
+.seasonal-bottom-nav a.active {
+    color: seagreen;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   9. MOBILE RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 400px) {
+
+    .seasonal-header {
+        min-height: 80px;
+        padding: 15px 18px;
+    }
+
+    .seasonal-logo {
+        font-size: 24px;
+    }
+
+    .seasonal-cart {
+        font-size: 20px;
+    }
+
+    .seasonal-main {
+        padding: 45px 18px 70px;
+    }
+
+    .season-heading {
+        min-height: 65px;
+        padding: 14px;
+    }
+
+    .season-heading h2 {
+        font-size: 17px;
+    }
+
+    .season-heading span {
+        font-size: 11px;
+    }
+
+    .season-crop-row {
+        min-height: 70px;
+        padding: 10px 12px;
+    }
+
+    .season-crop-row h3 {
+        font-size: 15px;
+    }
+
+    .crop-labels {
+        gap: 5px;
+    }
+
+    .availability-label {
+        min-width: 80px;
+        min-height: 36px;
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    .both-label {
+        min-width: 75px;
+        min-height: 36px;
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .seasonal-bottom-nav {
+        min-height: 65px;
+    }
+
+    .seasonal-bottom-nav a {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =========================================
+   10. VERY SMALL SCREENS
+========================================= */
+
+@media screen and (max-width: 340px) {
+
+    .seasonal-main {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .season-crop-row {
+        padding: 9px;
+    }
+
+    .availability-label {
+        min-width: 70px;
+    }
+
+    .both-label {
+        min-width: 65px;
+    }
+
+}
+
+/* =========================================
+   HEADER AND LOGO STYLING
+========================================= */
+
+.seasonal-header {
+    width: 100%;
+    min-height: 105px;
+    padding: 15px 25px;
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* LOGO CONTAINER */
+
+.seasonal-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+/* LOGO IMAGE */
+
+.seasonal-logo img {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: 65px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* CART */
+
+.seasonal-cart {
+    color: seagreen;
+    font-size: 23px;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+/* SMALL SCREEN ADJUSTMENT */
+
+@media screen and (max-width: 400px) {
+
+    .seasonal-header {
+        min-height: 90px;
+        padding: 12px 15px;
+    }
+
+    .seasonal-logo img {
+        width: 155px;
+        height: 55px;
+    }
+
+    .seasonal-cart {
+        font-size: 19px;
+    }
+
+}

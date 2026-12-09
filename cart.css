@@ -1,0 +1,401 @@
+
+/* =================================
+   FRESHFARM CART PAGE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9f4;
+    color: #1f2933;
+}
+
+
+/* HEADER */
+
+.cart-header {
+    background: #ffffff;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo img {
+    width: 125px;
+    height: auto;
+    object-fit: contain;
+}
+
+.cart-header h2 {
+    color: #2f6b3f;
+    font-size: 20px;
+}
+
+
+/* CHECKOUT NAVIGATION */
+
+.checkout-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 25px 10px;
+    background: #ffffff;
+}
+
+.checkout-steps a {
+    text-decoration: none;
+    color: #777;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.checkout-steps a.active {
+    color: #2f6b3f;
+    border-bottom: 2px solid #2f6b3f;
+    padding-bottom: 5px;
+}
+
+.checkout-steps span {
+    color: #aaa;
+}
+
+
+/* MAIN CART */
+
+.cart-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.cart-container h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cart-description {
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+/* CART ITEMS */
+
+#cartItems {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    min-height: 120px;
+    margin-bottom: 25px;
+}
+
+
+/* CART SUMMARY */
+
+.cart-summary {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 450px;
+    margin-left: auto;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.summary-row strong {
+    text-align: right;
+}
+
+.total-row {
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* CHECKOUT BUTTON */
+
+#checkoutBtn {
+    width: 100%;
+    padding: 15px;
+    background: #2f6b3f;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#checkoutBtn:hover {
+    background: #245531;
+}
+
+
+/* CONTINUE SHOPPING */
+
+.continue-shopping {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #2f6b3f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* FOOTER */
+
+.cart-footer {
+    background: #ffffff;
+    padding: 25px 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.cart-footer a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.cart-footer a.active {
+    color: #2f6b3f;
+    font-weight: bold;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .cart-header {
+        padding: 15px 5%;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .cart-header h2 {
+        font-size: 17px;
+    }
+
+    .checkout-steps {
+        gap: 10px;
+    }
+
+    .checkout-steps a {
+        font-size: 12px;
+    }
+
+    .cart-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .cart-container h1 {
+        font-size: 23px;
+    }
+
+    .cart-summary {
+        max-width: 100%;
+    }
+
+    .cart-footer {
+        gap: 18px;
+    }
+}
+
+/* =====================================
+   FRESHFARM PRODUCT CART DESIGN
+===================================== */
+
+#cartItems {
+    background: transparent;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.cart-item {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cart-item img {
+    display: block;
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.cart-item-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.cart-item-details h3 {
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+
+.cart-item-details p {
+    color: #2f6b3f;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #2f6b3f;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.quantity {
+    min-width: 38px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.cart-item-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 22px;
+}
+
+.item-total {
+    color: #1f2933;
+    font-size: 21px;
+}
+
+.remove-btn {
+    border: none;
+    background: transparent;
+    color: #d62828;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.empty-cart {
+    background: #ffffff;
+    padding: 35px 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.empty-cart a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2f6b3f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ORANGE CHECKOUT BUTTON */
+
+#checkoutBtn {
+    background: #f47700;
+    border-radius: 12px;
+    padding: 17px;
+}
+
+#checkoutBtn:hover {
+    background: #d96500;
+}
+
+#checkoutBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* MOBILE CART */
+
+@media (max-width: 600px) {
+
+    .cart-item {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .cart-item img {
+        width: 80px;
+        height: 85px;
+    }
+
+    .cart-item-details h3 {
+        font-size: 16px;
+    }
+
+    .cart-item-details p {
+        font-size: 12px;
+    }
+
+    .quantity-controls {
+        gap: 7px;
+    }
+
+    .quantity-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 19px;
+    }
+
+    .item-total {
+        font-size: 16px;
+    }
+
+    .remove-btn {
+        font-size: 20px;
+    }
+
+    .cart-item-right {
+        gap: 18px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+}
