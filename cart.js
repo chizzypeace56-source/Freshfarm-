@@ -381,6 +381,15 @@ async function initialiseCart() {
     console.log("Freshfarm cart loaded successfully.");
 
     console.log("Saved cart products:", cart);
+   console.log("Cart subtotal:", cart.reduce(
+    (total, item) => {
+        return total +
+            (Number(item.price) * Number(item.quantity));
+    },
+    0
+));
+
+console.log("Exchange rate:", FreshfarmCurrency.getRate());
 
 }
 
