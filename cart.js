@@ -381,7 +381,7 @@ async function initialiseCart() {
     console.log("Freshfarm cart loaded successfully.");
 
     console.log("Saved cart products:", cart);
-   console.log("Cart subtotal:", cart.reduce(
+    console.log("Cart subtotal:", cart.reduce(
     (total, item) => {
         return total +
             (Number(item.price) * Number(item.quantity));
