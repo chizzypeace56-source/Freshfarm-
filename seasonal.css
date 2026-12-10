@@ -27,7 +27,6 @@ body {
 }
 
 
-
 /* =========================================
    2. HEADER
 ========================================= */
@@ -438,4 +437,63 @@ body {
         font-size: 19px;
     }
 
+}
+
+/* =================================
+   SEASONAL GUIDE
+================================= */
+
+.seasonal-guide {
+    background: #f0f6ec;
+    padding: 22px;
+    margin: 25px 15px;
+    border-radius: 12px;
+}
+
+.guide-heading h2 {
+    color: #2f6b3f;
+    margin-bottom: 8px;
+}
+
+.guide-heading p {
+    color: #555;
+    line-height: 1.6;
+}
+
+#seasonGuideBtn {
+    background: #2f6b3f;
+    color: white;
+    border: none;
+    padding: 13px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+#seasonGuideContent {
+    margin-top: 18px;
+}
+
+.guide-item {
+    background: white;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.guide-item h3 {
+    color: #2f6b3f;
+    margin-bottom: 6px;
+}
+
+.guide-item p {
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+}
+
+#seasonGuideContent[hidden] {
+    display: none;
 }
