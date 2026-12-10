@@ -12,7 +12,7 @@ const products = {
 
     pepper: {
         name: "Pepper",
-        image: "image/pepper.jpg",
+        image: "pepper.jpg",
         price: 5,
         season: "In season",
         stock: 150000,
@@ -21,7 +21,7 @@ const products = {
 
     onion: {
         name: "Onion",
-        image: "image/onion.jpg",
+        image: "onion.jpg",
         price: 10,
         season: "In season",
         stock: 120000,
@@ -30,7 +30,7 @@ const products = {
 
     cocoa: {
         name: "Cocoa",
-        image: "image/cocoa.jpg",
+        image: "cocoa.jpg",
         price: 20,
         season: "Low stock",
         stock: 50,
@@ -39,7 +39,7 @@ const products = {
 
     millet: {
         name: "Millet",
-        image: "image/millet.jpg",
+        image: "millet.jpg",
         price: 15,
         season: "Out of season",
         stock: 0,
