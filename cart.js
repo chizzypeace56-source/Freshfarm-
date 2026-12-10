@@ -281,33 +281,28 @@ if (cartItems) {
    8. UPDATE ORDER SUMMARY
 ========================================= */
 
+
 function updateCartSummary() {
 
-    const subtotal = cart.reduce(
-        (total, item) => {
+    // Calculate total quantity and order amount
+    let subtotal = 0;
+    let totalItems = 0;
 
-            return total +
-                (getItemPrice(item) * getItemQuantity(item));
+    cart.forEach(item => {
 
-        },
-        0
-    );
+        const price = getItemPrice(item);
+        const quantity = getItemQuantity(item);
 
+        subtotal += price * quantity;
+        totalItems += quantity;
 
-    const totalItems = cart.reduce(
-        (total, item) => {
+    });
 
-            return total + getItemQuantity(item);
-
-        },
-        0
-    );
-
-
+    // Convert total to naira
     const nairaSubtotal =
         FreshfarmCurrency.toNaira(subtotal);
 
-
+    // Display subtotal
     if (cartSubtotal) {
 
         cartSubtotal.innerHTML = `
@@ -317,9 +312,10 @@ function updateCartSummary() {
                 ${FreshfarmCurrency.formatNGN(nairaSubtotal)}
             </strong>
         `;
+
     }
 
-
+    // Display actual cart total
     if (cartTotal) {
 
         cartTotal.innerHTML = `
@@ -329,14 +325,15 @@ function updateCartSummary() {
                 ${FreshfarmCurrency.formatNGN(nairaSubtotal)}
             </strong>
         `;
+
     }
 
-
+    // Update cart item count
     if (cartCount) {
         cartCount.textContent = totalItems;
     }
 
-
+    // Disable checkout if cart is empty
     if (checkoutBtn) {
         checkoutBtn.disabled = cart.length === 0;
     }
