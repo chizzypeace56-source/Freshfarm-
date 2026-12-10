@@ -1,0 +1,346 @@
+
+/* =========================================
+   FRESHFARM - PRODUCT DETAILS PAGE
+========================================= */
+
+
+/* GENERAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: oldlace;
+    color: #171717;
+    line-height: 1.5;
+    min-height: 100vh;
+    padding-bottom: 90px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.product-header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 25px;
+
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.back-link {
+    color: darkgreen;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.product-cart {
+    color: darkgreen;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   MAIN PRODUCT CONTENT
+========================================= */
+
+.product-main {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    padding: 55px 25px 30px;
+}
+
+.product-details {
+    width: 100%;
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.product-image {
+    width: 100%;
+    height: 330px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    background: #eee5d7;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =========================================
+   PRODUCT NAME
+========================================= */
+
+.product-details h1 {
+    font-size: 29px;
+    font-weight: 800;
+    color: #171717;
+    margin-bottom: 5px;
+}
+
+
+/* =========================================
+   SEASONAL LABEL
+========================================= */
+
+.product-season {
+    display: inline-block;
+
+    background: gold;
+    color: #171717;
+
+    padding: 5px 15px;
+    border-radius: 25px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    margin-bottom: 7px;
+}
+
+
+/* =========================================
+   PRODUCT PRICE
+========================================= */
+
+.product-price {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: #171717;
+}
+
+
+/* =========================================
+   STOCK INFORMATION
+========================================= */
+
+.product-stock {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   QUANTITY SECTION
+========================================= */
+
+.quantity-section {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.quantity-section label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.quantity-section input {
+    width: 100%;
+    height: 52px;
+
+    padding: 10px 14px;
+
+    border: 1px solid gray;
+    border-radius: 9px;
+
+    background: white;
+
+    font-size: 18px;
+    color: #171717;
+
+    outline: none;
+}
+
+.quantity-section input:focus {
+    border: 2px solid seagreen;
+}
+
+
+/* =========================================
+   PRODUCT ACTION BUTTONS
+========================================= */
+
+.product-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 115px;
+}
+
+
+/* ADD TO CART */
+
+.product-add-btn {
+    width: 100%;
+    min-height: 57px;
+
+    background: chocolate;
+    color: white;
+
+    border: none;
+    border-radius: 17px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.product-add-btn:hover {
+    background: saddlebrown;
+}
+
+
+/* SEND INQUIRY */
+
+.product-inquiry-btn {
+    width: 100%;
+    min-height: 57px;
+
+    background: white;
+    color: darkgreen;
+
+    border: 2px solid seagreen;
+    border-radius: 9px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.product-inquiry-btn:hover {
+    background: #e5eee3;
+}
+
+
+/* =========================================
+   BOTTOM NAVIGATION
+========================================= */
+
+.product-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 70px;
+
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    border-top: 1px solid lightgray;
+
+    z-index: 100;
+}
+
+.product-bottom-nav a {
+    color: #171717;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.product-bottom-nav a:active {
+    color: seagreen;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .product-header {
+        min-height: 80px;
+        padding: 12px 20px;
+    }
+
+    .product-cart {
+        font-size: 19px;
+    }
+
+    .product-main {
+        padding: 65px 15px 25px;
+    }
+
+    .product-image {
+        height: 330px;
+    }
+
+    .product-details h1 {
+        font-size: 28px;
+    }
+
+    .product-price {
+        font-size: 18px;
+    }
+
+    .product-stock {
+        font-size: 16px;
+    }
+
+    .product-actions {
+        margin-top: 115px;
+    }
+
+    .product-bottom-nav a {
+        font-size: 12px;
+    }
+
+}
+
+
+/* SMALL PHONES */
+
+@media screen and (max-width: 380px) {
+
+    .product-image {
+        height: 260px;
+    }
+
+    .product-main {
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+
+    .product-details h1 {
+        font-size: 25px;
+    }
+
+    .product-actions {
+        margin-top: 80px;
+    }
+
+}

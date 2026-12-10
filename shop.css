@@ -1,0 +1,556 @@
+
+/* =========================================
+   FRESHFARM - SHOP PAGE STYLES
+========================================= */
+
+
+/* GENERAL RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: oldlace;
+    color: black;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   SHOP HEADER
+========================================= */
+
+.shop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 10px 20px;
+    min-height: 100px;
+}
+
+.shop-logo {
+    width: 200px;
+    height: 80px;
+}
+
+.shop-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.shop-cart {
+    color: darkgreen;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+/* =========================================
+   MAIN SHOP CONTENT
+========================================= */
+
+.shop-main {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px 20px 110px;
+}
+
+.shop-main h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+
+/* =========================================
+   SEARCH SECTION
+========================================= */
+
+.search-section {
+    margin-bottom: 65px;
+}
+
+.search-section label {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: black;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 17px 14px;
+    border: 2px solid gray;
+    border-radius: 9px;
+    background: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-section input:focus {
+    border-color: seagreen;
+}
+
+
+/* =========================================
+   SHOP PRODUCT GRID
+========================================= */
+
+.shop-product-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 20px;
+}
+
+.shop-product-card {
+    background: white;
+    border-radius: 17px;
+    padding: 12px;
+    min-width: 0;
+}
+
+.shop-product-image {
+    width: 100%;
+    height: 105px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: whitesmoke;
+}
+
+.shop-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.shop-product-card h2 {
+    font-size: 19px;
+    color: black;
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+.shop-season-label {
+    display: inline-block;
+    background: gold;
+    color: black;
+    padding: 5px 13px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.shop-price {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: black;
+}
+
+
+/* =========================================
+   PRODUCT BUTTONS
+========================================= */
+
+.shop-add-btn,
+.notify-btn {
+    width: 100%;
+    border: none;
+    background: chocolate;
+    color: white;
+    padding: 10px 5px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.shop-add-btn:hover,
+.notify-btn:hover {
+    background: saddlebrown;
+}
+
+
+/* =========================================
+   NO PRODUCTS MESSAGE
+========================================= */
+
+.no-products {
+    display: none;
+    text-align: center;
+    margin-top: 30px;
+    color: dimgray;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   BOTTOM NAVIGATION
+========================================= */
+
+.shop-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: white;
+    border-top: 1px solid lightgray;
+    padding: 15px 5px;
+    z-index: 100;
+}
+
+.shop-bottom-nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+}
+
+.shop-bottom-nav a.active {
+    color: seagreen;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .shop-header {
+        min-height: 85px;
+        padding: 8px 15px;
+    }
+
+    .shop-logo {
+        width: 170px;
+        height: 70px;
+    }
+
+    .shop-cart {
+        font-size: 18px;
+    }
+
+    .shop-main {
+        padding: 30px 15px 110px;
+    }
+
+    .shop-main h1 {
+        font-size: 26px;
+    }
+
+    .search-section {
+        margin-bottom: 65px;
+    }
+
+    .shop-product-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 18px;
+    }
+
+    .shop-product-card {
+        padding: 10px;
+    }
+
+    .shop-product-image {
+        height: 100px;
+    }
+
+    .shop-product-card h2 {
+        font-size: 17px;
+    }
+
+    .shop-season-label {
+        font-size: 14px;
+    }
+
+    .shop-price {
+        font-size: 15px;
+    }
+
+    .shop-add-btn,
+    .notify-btn {
+        font-size: 13px;
+    }
+
+    .shop-bottom-nav a {
+        font-size: 11px;
+    }
+}
+
+/* =========================================
+   FRESHFARM - SEASONAL PAGE CSS
+========================================= */
+
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: oldlace;
+    color: black;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 90px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.seasonal-header {
+    background-color: white;
+    min-height: 85px;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.seasonal-logo {
+    color: darkgreen;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.seasonal-cart {
+    color: seagreen;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.seasonal-main {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 55px 25px;
+}
+
+
+/* =========================================
+   SEASON SECTIONS
+========================================= */
+
+.season-section {
+    width: 100%;
+    margin-bottom: 40px;
+    border: 1px solid darkgray;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: white;
+}
+
+
+/* SEASON HEADINGS */
+
+.season-heading {
+    min-height: 72px;
+    padding: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: white;
+}
+
+.season-heading h2 {
+    font-size: 19px;
+}
+
+.season-heading span {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* RAINY SEASON */
+
+.rainy-heading {
+    background-color: darkgreen;
+}
+
+
+/* DRY SEASON */
+
+.dry-heading {
+    background-color: chocolate;
+}
+
+
+/* =========================================
+   CROP ROWS
+========================================= */
+
+.season-crop-row {
+    min-height: 76px;
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: white;
+    border-top: 1px solid darkgray;
+    gap: 8px;
+}
+
+.season-crop-row h3 {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   CROP LABELS
+========================================= */
+
+.crop-labels {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.availability-label,
+.both-label {
+    display: inline-block;
+    padding: 11px 15px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.availability-label {
+    background-color: gold;
+    color: black;
+}
+
+.both-label {
+    background-color: #dce9d8;
+    color: black;
+    min-width: 75px;
+}
+
+
+/* =========================================
+   BOTTOM NAVIGATION
+========================================= */
+
+.seasonal-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 70px;
+
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    border-top: 1px solid lightgray;
+    z-index: 100;
+}
+
+.seasonal-bottom-nav a {
+    color: black;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.seasonal-bottom-nav a.active {
+    color: seagreen;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media screen and (max-width: 380px) {
+
+    .seasonal-main {
+        padding: 35px 15px;
+    }
+
+    .season-crop-row {
+        padding: 10px;
+    }
+
+    .season-crop-row h3 {
+        font-size: 15px;
+    }
+
+    .availability-label,
+    .both-label {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .season-heading {
+        padding: 14px;
+    }
+
+    .season-heading h2 {
+        font-size: 17px;
+    }
+
+    .season-heading span {
+        font-size: 11px;
+    }
+
+}
+.shop-product-image {
+    display: block;
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.shop-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.cart-link,
+.bottom-cart-link {
+    display: inline-block;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+}

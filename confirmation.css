@@ -1,0 +1,391 @@
+
+/* ==========================================
+   FRESHFARM - CONFIRMATION PAGE STYLING
+========================================== */
+
+
+/* ==========================================
+   1. GLOBAL STYLES
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9f4;
+    color: #1f2933;
+    line-height: 1.6;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   2. HEADER
+========================================== */
+
+.confirmation-header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5eadf;
+}
+
+.logo img {
+    width: 145px;
+    height: auto;
+    display: block;
+}
+
+.back-to-shop {
+    color: #2f6b3f;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.back-to-shop:hover {
+    color: #e58b35;
+}
+
+
+/* ==========================================
+   3. MAIN CONTAINER
+========================================== */
+
+.confirmation-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 45px auto;
+}
+
+
+/* ==========================================
+   4. SUCCESS CARD
+========================================== */
+
+.success-card {
+    background: #ffffff;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e8eee3;
+    margin-bottom: 25px;
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    background: #e4f2e5;
+    color: #2f6b3f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    font-weight: 900;
+}
+
+.success-card h1 {
+    color: #2f6b3f;
+    font-size: 29px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.success-message {
+    color: #59645a;
+    font-size: 15px;
+    font-weight: 600;
+    max-width: 500px;
+    margin: 0 auto 25px;
+}
+
+
+/* ==========================================
+   5. ORDER REFERENCE
+========================================== */
+
+.order-reference {
+    background: #f7f9f4;
+    border: 1px dashed #2f6b3f;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.order-reference span {
+    color: #687568;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.order-reference strong {
+    color: #2f6b3f;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+
+/* ==========================================
+   6. ORDER SUMMARY
+========================================== */
+
+.order-summary {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    border: 1px solid #e8eee3;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.order-summary h2,
+.delivery-information h2 {
+    color: #2f6b3f;
+    font-size: 21px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.product-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf0e9;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.product-row strong {
+    color: #2f6b3f;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+
+/* ==========================================
+   7. TOTAL AMOUNT
+========================================== */
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid #e8eee3;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.summary-total strong {
+    color: #e58b35;
+    font-size: 21px;
+    font-weight: 900;
+}
+
+
+/* ==========================================
+   8. DELIVERY INFORMATION
+========================================== */
+
+.delivery-information {
+    background: #eaf4e5;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    border-left: 5px solid #2f6b3f;
+}
+
+.delivery-information h2 {
+    margin-bottom: 10px;
+}
+
+.delivery-information p {
+    color: #4c5b4d;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   9. ESTIMATED DELIVERY
+========================================== */
+
+.estimated-delivery {
+    background: #ffffff;
+    border: 1px solid #dce9d7;
+    border-radius: 13px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.delivery-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    background: #fff0df;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.delivery-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.delivery-text span {
+    color: #667466;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.delivery-text strong {
+    color: #2f6b3f;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.delivery-text small {
+    color: #697569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   10. CONTINUE SHOPPING BUTTON
+========================================== */
+
+.shop-again-btn {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    background: #2f6b3f;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 900;
+    transition: 0.3s ease;
+}
+
+.shop-again-btn:hover {
+    background: #e58b35;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   11. FOOTER
+========================================== */
+
+.confirmation-footer {
+    background: #2f6b3f;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 55px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   12. MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 600px) {
+
+    .confirmation-header {
+        padding: 13px 5%;
+        min-height: 70px;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    .back-to-shop {
+        font-size: 12px;
+    }
+
+    .confirmation-container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .success-card {
+        padding: 30px 18px;
+    }
+
+    .success-card h1 {
+        font-size: 23px;
+    }
+
+    .success-message {
+        font-size: 13px;
+    }
+
+    .order-summary,
+    .delivery-information {
+        padding: 22px 17px;
+    }
+
+    .order-summary h2,
+    .delivery-information h2 {
+        font-size: 19px;
+    }
+
+    .product-row {
+        font-size: 13px;
+    }
+
+    .summary-total {
+        font-size: 15px;
+    }
+
+    .summary-total strong {
+        font-size: 18px;
+    }
+
+    .estimated-delivery {
+        padding: 14px 11px;
+        gap: 10px;
+    }
+
+    .delivery-text strong {
+        font-size: 15px;
+    }
+
+    .delivery-text small {
+        font-size: 11px;
+    }
+
+}
