@@ -368,30 +368,46 @@ if (checkoutBtn) {
 }
 
 
+
 /* =========================================
    10. INITIALISE CART PAGE
 ========================================= */
 
 async function initialiseCart() {
 
+    // Initialise currency system
     await FreshfarmCurrency.initialize();
 
+    // Display cart products
     displayCart();
 
+    // Debugging information
     console.log("Freshfarm cart loaded successfully.");
 
     console.log("Saved cart products:", cart);
-    console.log("Cart subtotal:", cart.reduce(
-    (total, item) => {
-        return total +
-            (Number(item.price) * Number(item.quantity));
-    },
-    0
-));
 
-console.log("Exchange rate:", FreshfarmCurrency.getRate());
+    // Calculate cart subtotal
+    const subtotal = cart.reduce(
+        (total, item) => {
+
+            const price = Number(item.price);
+            const quantity = Number(item.quantity);
+
+            return total + (price * quantity);
+
+        },
+        0
+    );
+
+    console.log("Cart subtotal:", subtotal);
+
+    // Display exchange rate
+    console.log(
+        "Exchange rate:",
+        FreshfarmCurrency.getRate()
+    );
 
 }
 
+// Run cart initialisation
 initialiseCart();
-   
