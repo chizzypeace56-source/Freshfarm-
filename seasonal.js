@@ -72,3 +72,36 @@ updateSeasonalCart();
 ========================================= */
 
 console.log("FreshFarm Seasonal page loaded successfully.");
+
+/* =================================
+   SEASONAL GUIDE TOGGLE
+================================= */
+
+const seasonGuideBtn =
+    document.getElementById("seasonGuideBtn");
+
+const seasonGuideContent =
+    document.getElementById("seasonGuideContent");
+
+if (seasonGuideBtn && seasonGuideContent) {
+
+    seasonGuideBtn.addEventListener("click", function() {
+
+        const isExpanded =
+            this.getAttribute("aria-expanded") === "true";
+
+        seasonGuideContent.hidden = isExpanded;
+
+        this.setAttribute(
+            "aria-expanded",
+            String(!isExpanded)
+        );
+
+        this.textContent = isExpanded
+            ? "What do these labels mean? +"
+            : "Close seasonal guide −";
+
+    });
+
+}
+
