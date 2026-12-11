@@ -104,4 +104,4 @@ if (seasonGuideBtn && seasonGuideContent) {
     });
 
 }
-alert("Seasonal JavaScript is running!");
+
